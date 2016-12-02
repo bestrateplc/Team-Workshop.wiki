@@ -1,0 +1,1 @@
+Better a day in the house of The Lord than a thousand outside.
